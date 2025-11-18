@@ -5,7 +5,7 @@ services:
     image: fabreguesm/flxwebapi:2.8.327
     hostname: flxwebapi-botasesor
     ports:
-      - '5019:5000'
+      - '5019:5019'
     networks:
       - traefik      
     volumes:
