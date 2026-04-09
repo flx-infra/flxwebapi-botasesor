@@ -2,7 +2,7 @@ version: '3.6'
 
 services:
   flxwebapi:
-    image: fabreguesm/flxwebapi:2.8.327
+    image: fabreguesm/flxwebapi:2.8.332.0
     hostname: flxwebapi-botasesor
     ports:
       - '5019:5000'
